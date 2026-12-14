@@ -1,0 +1,19 @@
+{
+  "port": 8899,
+  "interval": 1.0,
+  "ping_target": "auto",
+  "alerts_enabled": true,
+  "fps_enabled": true,
+  "fps_process_name": "",
+  "fps_pid": 0,
+  "thresholds": {
+    "cpu_temp": 85.0,
+    "gpu_temp": 85.0,
+    "disk_temp": 55.0,
+    "cpu_percent": 90.0,
+    "gpu_percent": 90.0,
+    "mem_percent": 90.0,
+    "disk_free_percent": 10.0,
+    "battery_low": 15.0
+  }
+}
